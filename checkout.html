@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Clothing Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <section id="header">
+        <a href="#"><img src="img/Logo.png" class="Logo" alt=""></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Women.html">Women</a></li>
+                <li><a href="Men.html">Men</a></li>
+                <li><a href="Kids.html">Kids</a></li>
+                <li><a href="cart.html" class="active"><i class="fa-solid fa-bag-shopping"></i></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <h2 class="checkout-title">Checkout</h2>
+
+    <section id="checkout-container">
+        <div class="billing-form">
+            <h3>Shipping Details</h3>
+            <form id="orderForm" onsubmit="placeOrder(event)">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="text" id="phone" placeholder="Phone Number" required>
+                <textarea id="address" rows="4" placeholder="Delivery Address" required></textarea>
+                <input type="text" id="city" placeholder="City" required>
+                <input type="text" id="pincode" placeholder="Pincode" required>
+                
+                <h3>Payment Method</h3>
+                <label class="payment-label">
+                    <input type="radio" name="payment" checked> Cash on Delivery (COD)
+                </label>
+                
+                <button type="submit" class="order-btn">Confirm Order</button>
+            </form>
+        </div>
+
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-row">
+                <span>Items Subtotal:</span>
+                <span id="checkout-subtotal">Rs. 0</span>
+            </div>
+            <div class="summary-row">
+                <span>Shipping:</span>
+                <span style="color: green; font-weight: 600;">FREE</span>
+            </div>
+            <hr class="summary-hr">
+            <div class="summary-row total-row">
+                <span>Total Amount:</span>
+                <span id="checkout-total">Rs. 0</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <h4>ONLINE SHOPPING</h4>
+            <p>Men</p><p>Women</p><p>Kids</p><p>Beauty</p><p>GenZ</p>
+        </div>
+        <div class="copyright">
+            <p>© 2024, Tech2 etc - HTML CSS Ecommerce Template</p>
+        </div>
+    </footer>
+
+    <script>
+        
+        document.addEventListener("DOMContentLoaded", function() {
+            let totalAmount = localStorage.getItem('cartTotal') || "0"; 
+            totalAmount = totalAmount.replace("Rs.", "").trim();
+
+            document.getElementById('checkout-subtotal').innerText = "Rs. " + totalAmount;
+            document.getElementById('checkout-total').innerText = "Rs. " + totalAmount;
+        });
+
+       
+        function placeOrder(event) {
+            event.preventDefault(); 
+
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+
+            alert(`Thank you, ${name}! Your order has been placed successfully.\nWe will contact you on ${phone} shortly.`);
+
+        
+            localStorage.removeItem('cartItems'); 
+            localStorage.removeItem('cartTotal');
+
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>

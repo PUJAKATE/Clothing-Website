@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Website </title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="header">
+        <a href="#"><img src="img/Logo.png" class="Logo" alt=""></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a  href="index.html">Home</a></li>
+                <li><a class="active" href="Women.html">Women</a></li>
+                <li><a href="Men.html">Men</a></li>
+                <li><a href="Kids.html">Kids</a></li>
+                <li><a href="profile.html"><i class="fa-regular fa-user"></i></a></li>
+                
+                <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="page-header">
+
+        <h2>Stayhome</h2>
+       
+        <p>Save more with coupons & up to 70% off!</p><br>
+        
+    </section>
+
+    <section id="product1" class="section-p1">
+        
+        <div class="pro-container">
+            <div class="pro" onclick="selectProduct('img/products/f1.png', 'Paithani Lehenga Set', 'Rs.2500')">
+                <img src="img/products/f1.png" alt="">
+                <div class="des">
+                    <span>Gita</span>
+                    <h5>Paithani Lehenga Set</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.2500</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/f2.png', 'Women Trousers', 'Rs.599')">
+                <img src="img/products/f2.png" alt="">
+                <div class="des">
+                    <span>H&M </span>
+                    <h5>Women Trousers</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.599</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/f3.png', 'Party wear Lehenga', 'Rs.884')"> 
+                <img src="img/products/f3.png" alt="">
+                <div class="des">
+                    <span>Rangpishak</span>
+                    <h5>Party wear Lehenga</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.884</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/f4.png', 'Casual Women Top', 'Rs.249')">
+                <img src="img/products/f4.png" alt="">
+                <div class="des">
+                    <span>Tokiyo Talkies</span>
+                    <h5>Casual Women Top</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.249</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/f5.png', 'Indo Western Dress', 'Rs.2490')">
+                <img src="img/products/f5.png" alt="">
+                <div class="des">
+                    <span>Noor</span>
+                    <h5>Indo Western Dress</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.2490</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/f6.png', 'Cotton silk Blend Saree', 'Rs.449')">
+                <img src="img/products/f6.png" alt="">
+                <div class="des">
+                    <span>Fabindia</span>
+                    <h5>Cotton silk Blend Saree</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.449</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/f7.png', 'High-rise baggy fit', 'Rs.800')">
+                <img src="img/products/f7.png" alt="">
+                <div class="des">
+                    <span>MM</span>
+                    <h5>High-rise baggy fit</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.800</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+             <div class="pro" onclick="selectProduct('img/products/f8.png', 'Net Lehenga Choli', 'Rs.3249')">
+                <img src="img/products/f8.png" alt="">
+                <div class="des">
+                    <span>Libas</span>
+                    <h5>Net Lehenga Choli</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.3249</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+       
+            <div class="pro" onclick="selectProduct('img/products/w2.png', 'Women Jumpsuit', 'Rs.2500')">
+                <img src="img/products/w2.png" alt="">
+                <div class="des">
+                    <span>Gita</span>
+                    <h5>Women Jumpsuit</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.2500</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/n2.png', 'Women Casual Shirts', 'Rs.599')">
+                <img src="img/products/n2.png" alt="">
+                <div class="des">
+                    <span>H&M </span>
+                    <h5>Women Casual Shirts</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.599</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/w3.png', 'Women Anarkali suit', 'Rs.884')">
+                <img src="img/products/w3.png" alt="">
+                <div class="des">
+                    <span>Rangpishak</span>
+                    <h5>Women Anarkali suit</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.884</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro"onclick="selectProduct('img/products/n4.png', 'Women Casual Top', 'Rs.249')" >
+                <img src="img/products/n4.png" alt="">
+                <div class="des">
+                    <span>Tokiyo Talkies</span>
+                    <h5>Women Casual Top</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.249</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/n9.png', 'Denim Jacket', 'Rs.2490')" >
+                <img src="img/products/n9.png" alt="">
+                <div class="des">
+                    <span>Noor</span>
+                    <h5>Denim Jacket</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.2490</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/w4.png', 'Women suit', 'Rs.449')">
+                <img src="img/products/w4.png" alt="" width="100" height="400">
+                <div class="des">
+                    <span>Fabindia</span>
+                    <h5>Women suit</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.449</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" onclick="selectProduct('img/products/n7.png', 'Women Casual Shirt', 'Rs.800')">
+                <img src="img/products/n7.png" alt="" height="400">
+                <div class="des">
+                    <span>MM</span>
+                    <h5>Women Casual Shirt</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.800</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+             <div class="pro" onclick="selectProduct('img/products/w1.png', 'Women Maxi Dress', 'Rs.3249')">
+                <img src="img/products/w1.png" alt="" width="50" height="400">
+                <div class="des">
+                    <span>Libas</span>
+                    <h5>Women Maxi Dress</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs.3249</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="pagination" class="section-p1">
+        <a href="#">1</a>
+        <a href="#">2</a>
+        <a href="#"><i class="fa-solid fa-long-arrow-alt-right"></i></a>
+    </section>
+    <footer class="section-p1">
+        <div class="col">
+            <h4>ONLINE SHOPPING</h4>
+            <P>Men</P>
+             <P>Women</P>
+              <P>Kids</P>
+                <P>Beauty</P>
+                 <P>GenZ    </P>
+
+            <div class="follow">
+                <h4>Follw us</h4>
+                <div class="icon">
+                <i class="fab fa-facebook-f"></i>
+                  <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                      <i class="fab fa-youtube"></i>
+            </div>
+        </div>     
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+             <a href="#">Delivery Information</a>
+              <a href="#">Privacy Policy</a>
+               <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign in</a>
+             <a href="#">View Cart</a>
+              <a href="#">My Wishlist</a>
+               <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+        </div>
+
+        <div class="col install">
+        <h4>Install App</h4>
+        <p>From App Store or Google Play</p>
+
+        <div class="row">
+            <img src="img/Pay/app.png" alt=""width="200" height="50">
+            <img src="img/Pay/play.png" alt=""width="200" height="50">
+        </div>
+
+        <p>Secured Payment Gateway</p>
+        <img src="img/Pay/pGateway.png" alt="" width="220" height="40">
+        </div> 
+
+         
+        <div class="copyright">
+            <p>© 2024, Tech2 etc -HTML CSS Ecommerce Template</p>
+        </div>
+    </footer>
+
+<script>
+        function selectProduct(img, name, price) {
+            
+            localStorage.setItem('selectedProductImg', img);
+            localStorage.setItem('selectedProductName', name);
+            localStorage.setItem('selectedProductPrice', price);
+            
+            
+            window.location.href = 'sproduct.html';
+        }
+    </script>
+
+</body>
+</html>
+
+
